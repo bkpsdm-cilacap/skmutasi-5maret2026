@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <title>File SK Mutasi Kepala SD dan SMP 5 Maret 2026 | BKPSDM Cilacap</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* RESET */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: black;
+    }
+
+    /* IFRAME FULL SCREEN */
+    iframe {
+      position: fixed;
+      inset: 0;               /* top:0 right:0 bottom:0 left:0 */
+      width: 100vw;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <iframe
+    id="timerFrame"
+    src="https://script.google.com/macros/s/AKfycbzgvK8HpIfbxRqQAp4O-fnJpUaJiIgqIB-c9_U3T4Npvs3z0RhjE9zC8j-O1iW8Z0jD/exec"
+    allowfullscreen
+    loading="eager">
+  </iframe>
+
+  <script>
+    // Fullscreen hanya bisa dipicu oleh interaksi user (aturan browser)
+    document.addEventListener('click', () => {
+      const iframe = document.getElementById('timerFrame');
+      if (iframe.requestFullscreen) {
+        iframe.requestFullscreen();
+      }
+    });
+  </script>
+
+</body>
+</html>
